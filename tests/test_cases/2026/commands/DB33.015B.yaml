@@ -1,0 +1,20 @@
+command_id: DB33.015B
+test_cases:
+- expected_values:
+    BAT_SOC: 44.70588
+  response: |-
+    18DAF10103415B72
+    18DAF10E03415B72
+- expected_values:
+    BAT_SOC: 50.19608
+  response: 18DAF10103415B80
+- expected_values:
+    BAT_SOC: 61.17647
+  response: |-
+    18DAF10103415B9C
+    18DAF10E03415B9C
+- expected_values:
+    BAT_SOC: 38.03922
+  response: |-
+    18DAF10E03415B61
+    18DAF10103415B61
